@@ -9,7 +9,7 @@ package com.mycompany.concesionaria.model;
  * @author Dan
  */
 
-import java.awt.List;
+import java.util.List;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.Getter;
@@ -21,7 +21,7 @@ import lombok.Setter;
 public class CarroCombustion extends Carro {
 
     private String tipoCombustible;
-    private List mantenimientos;
+    private List <Mantenimiento> mantenimientos;
 
     @Override
     public double calcularPrecioFinal() {

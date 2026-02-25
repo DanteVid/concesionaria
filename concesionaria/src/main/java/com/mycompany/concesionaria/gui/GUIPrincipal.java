@@ -76,6 +76,7 @@ public class GUIPrincipal extends javax.swing.JFrame {
         jMenu2.add(jMenuItem3);
 
         jMenuItem4.setText("Borrar un carro");
+        jMenuItem4.addActionListener(this::jMenuItem4ActionPerformed);
         jMenu2.add(jMenuItem4);
 
         jMenuBar1.add(jMenu2);
@@ -95,6 +96,7 @@ public class GUIPrincipal extends javax.swing.JFrame {
         jMenu5.add(jMenuItem9);
 
         jMenuItem10.setText("Borrar un carro");
+        jMenuItem10.addActionListener(this::jMenuItem10ActionPerformed);
         jMenu5.add(jMenuItem10);
 
         jMenuBar1.add(jMenu5);
@@ -144,7 +146,9 @@ public class GUIPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_jMenuItem2ActionPerformed
 
     private void jMenuItem3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem3ActionPerformed
-        
+        GUISearchCarroElectrico ventanaSearch = new GUISearchCarroElectrico();
+        ventanaSearch.setLocationRelativeTo(null);
+        ventanaSearch.setVisible(true);
     }//GEN-LAST:event_jMenuItem3ActionPerformed
 
     private void jMenuItem5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem5ActionPerformed
@@ -166,16 +170,32 @@ public class GUIPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_jMenuItem8ActionPerformed
 
     private void jMenuItem9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem9ActionPerformed
-        // TODO add your handling code here:
+        GUISearchCarroCombustion ventanaSearch = new GUISearchCarroCombustion();
+        ventanaSearch.setLocationRelativeTo(null);
+        ventanaSearch.setVisible(true);
     }//GEN-LAST:event_jMenuItem9ActionPerformed
 
     private void jMenuItem12ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem12ActionPerformed
-        // TODO add your handling code here:
+        GUICalculateValue ventanaValue = new GUICalculateValue();
+        ventanaValue.setLocationRelativeTo(null);
+        ventanaValue.setVisible(true);
     }//GEN-LAST:event_jMenuItem12ActionPerformed
 
     private void jMenuItem13ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem13ActionPerformed
         System.exit(0);
     }//GEN-LAST:event_jMenuItem13ActionPerformed
+
+    private void jMenuItem4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem4ActionPerformed
+        GUIDeleteCarroElectrico ventanaDelete = new GUIDeleteCarroElectrico();
+        ventanaDelete.setLocationRelativeTo(null);
+        ventanaDelete.setVisible(true);
+    }//GEN-LAST:event_jMenuItem4ActionPerformed
+
+    private void jMenuItem10ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem10ActionPerformed
+        GUIDeleteCarroCombustion ventanaDelete = new GUIDeleteCarroCombustion();
+        ventanaDelete.setLocationRelativeTo(null);
+        ventanaDelete.setVisible(true);
+    }//GEN-LAST:event_jMenuItem10ActionPerformed
 
     /**
      * @param args the command line arguments
